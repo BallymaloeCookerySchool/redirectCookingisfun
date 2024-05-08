@@ -18,7 +18,6 @@ class GeneralRedirect extends Controller
             return RedirectController::fullredirect('https://bcsdemophotos.imgix.net/2018/BCS/BM_F%26T_Ad_2016_03.jpg?w=500');
         }
 
-
         $urlsection = $url->getPath();
 
         foreach ($list as $urlRedirect){
