@@ -14,7 +14,7 @@ class GeneralRedirect extends Controller
 
         $url = Url::fromString(request()->fullUrl());
 
-        if (Str($url->getBasename())->contains(['.jpg','.jpeg','.png'])){
+        if (Str($url->getBasename())->lower()->contains(['.jpg','.jpeg','.png'])){
             return RedirectController::fullredirect('https://bcsdemophotos.imgix.net/2018/BCS/BM_F%26T_Ad_2016_03.jpg?w=500');
         }
 
@@ -107,6 +107,7 @@ class GeneralRedirect extends Controller
 ['/business/ballymaloe-business',''],
 ['/business/family-business',''],
 ['/certificate-cookery-course',''],
+['/certificate-cookery-course/reasons-to-enrol','/certificate-cookery-course/reasons-to-enrol'],
 ['/certificate-cookery-course/12-week-certificate-programme',''],
 ['/certificate-cookery-course/12-week-certificate-student-blogs','/certificate-cookery-course/student-blogs'],
 ['/certificate-cookery-course/61-examples-things-youll-learn','/certificate-cookery-course/61-examples-of-things-youll-learn'],
